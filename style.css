@@ -1,0 +1,154 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom, #eef8ff, #dff1ff);
+    color: #222;
+    line-height: 1.7;
+}
+
+
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgba(191, 233, 255, 0.95);
+    backdrop-filter: blur(10px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 40px;
+    z-index: 1000;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.08);
+}
+
+.navbar h1 {
+    color: #1565c0;
+    font-size: 28px;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #1565c0;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #0d47a1;
+}
+
+
+.section {
+    max-width: 1100px;
+    margin: 100px auto 50px auto;
+    padding: 40px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+}
+
+
+h2 {
+    color: #1565c0;
+    margin-bottom: 20px;
+    font-size: 32px;
+}
+
+p {
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+
+.slideshow {
+    width: 100%;
+    max-width: 900px;
+    margin: 30px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.slide {
+    width: 100%;
+    height: 500px;
+    object-fit: contain;
+    background-color: #eaf6ff;
+    border-radius: 20px;
+    padding: 15px;
+    display: none;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+
+.slide.active {
+    display: block;
+}
+
+#hjem {
+    text-align: center;
+}
+
+#hjem h2 {
+    font-size: 40px;
+}
+
+#hjem p {
+    font-size: 20px;
+}
+
+
+#kontakt p {
+    font-size: 20px;
+}
+
+
+.section:hover {
+    transform: translateY(-2px);
+    transition: 0.3s;
+}
+
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    .navbar ul {
+        flex-direction: column;
+        text-align: center;
+        margin-top: 10px;
+    }
+
+    .section {
+        margin: 130px 15px 30px;
+        padding: 25px;
+    }
+
+    h2 {
+        font-size: 26px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+
+    .slide {
+        height: 250px;
+    }
+}
